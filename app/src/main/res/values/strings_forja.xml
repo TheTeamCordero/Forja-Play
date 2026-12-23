@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="forja_brand" translatable="false">FORJA PLAY</string>
+    <string name="forja_search" translatable="false">Buscar videos</string>
+    <string name="forja_home" translatable="false">Inicio</string>
+    <string name="forja_recommended" translatable="false">Recomendados</string>
+    <string name="forja_library" translatable="false">Biblioteca</string>
+    <string name="forja_subscriptions" translatable="false">Suscripciones</string>
+    <string name="forja_history" translatable="false">Historial</string>
+    <string name="forja_settings" translatable="false">Ajustes</string>
+</resources>

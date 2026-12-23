@@ -97,6 +97,7 @@ import org.schabi.newpipe.util.StateSaver;
 import org.schabi.newpipe.util.ThemeHelper;
 import org.schabi.newpipe.util.external_communication.ShareUtils;
 import org.schabi.newpipe.views.FocusOverlayView;
+import org.schabi.newpipe.views.TvShell;
 
 import java.time.Instant;
 import java.time.temporal.ChronoUnit;
@@ -185,6 +186,7 @@ public class MainActivity extends AppCompatActivity {
         }
         if (DeviceUtils.isTv(this)) {
             FocusOverlayView.setupFocusObserver(this);
+            TvShell.install(this);
         }
         openMiniPlayerUponPlayerStarted();
 

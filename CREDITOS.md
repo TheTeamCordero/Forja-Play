@@ -15,3 +15,4 @@ Los avisos de autoría originales se conservan en cada archivo.
 - Tema negro por defecto y barras negras (settings_keys.xml, colors_services.xml)
 - Copia de seguridad automática desactivada (AndroidManifest.xml)
 - Flujo de compilación propio; se retiraron las automatizaciones y el material de tienda originales
+- Menú lateral y barra superior para TV (TvShell.java, MainActivity.java, strings_forja.xml)
